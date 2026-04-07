@@ -7,7 +7,7 @@
 
 ## About Me
 - 🎓 **4th Year Information Technology Student** at Mapúa Malayan Colleges Laguna.
-- 💼 **Currently on OJT** — eager to learn, contribute, and grow in a real-world environment.
+- 💼 **Available OJT** — eager to learn, contribute, and grow in a real-world environment.
 - 🛠️ **Technical Focus:** Web Development, Software Development, Mobile Development, Networking, Database & Backend, UI/UX Design.
 - 🎮 **Interests:** Huge gaming enthusiast — games are what got me into tech in the first place.
 - 📍 Laguna, Philippines.
